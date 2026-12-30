@@ -28,7 +28,7 @@ My goal is to progressively develop reproducible computational workflows for the
 - Vina results can vary slightly between runs, even with the same seed.
 - A docking score is an approximate estimate. It does not show that a compound is a good inhibitor; molecular dynamics and enzyme-inhibition assays would be needed. Cosmosiin is also predicted AMES-positive, so I consider it a starting scaffold, not a lead compound.
 
-## What I learned (to be written in my own words)
+## What I learned 
 - **Descriptors:** I learned how to calculate molecular weight, logP, TPSA and H-bond donors/acceptors with RDKit and to check Lipinski's rule. My values matched SwissADME for molecular weight and H-bond donors. H-bond acceptors differed for gallic acid and cinnamic acid because the two tools count atoms differently, and logP differs because SwissADME averages five methods.
 - **Docking with a script:** I learned how to prepare a receptor (protein atoms only, hydrogens added, charges) and a ligand, and how to run AutoDock Vina from the command line. I re-docked cosmosiin against 1LPB and obtained -10.07, -10.04 and -10.05 kcal/mol, close to the thesis value of -10.0.
 - **Reproducibility:** Even with the same seed, Vina gave slightly different values in two runs, so I report the saved results and describe the differences from my thesis protocol.
@@ -52,5 +52,4 @@ Later
 - [ ] Extend the workflow to the other thesis compounds and targets (alpha-amylase, alpha-glucosidase).
 - [ ] Cross-check the computational results with published experimental data.
 - [ ] Improve my Python skills and document each step and its scientific rationale.
-## Planned next steps
-- Learn molecular dynamics with a short OpenMM tutorial (not done yet).
+
